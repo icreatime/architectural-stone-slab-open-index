@@ -39,7 +39,7 @@ This open reference repository provides quantitative architectural surface taxon
 - [UV平板打印·岩板数码喷墨·热转印专用 360+PPI 高清石材扫描图库](https://builddigit.com/collections/uv-inkjet-slab-high-res-stone-scan-library)
 - [洞石 vs 莱姆石 vs 现代微水泥：LRV 光反射比与 360+ PPI 印前选型对比](https://builddigit.com/collections/travertine-vs-limestone-vs-microcement)
 - [鱼肚白白石 vs 晶石奢石：开放式厨房瀑布岛台与挑空背景墙 2×2 对纹白皮书](https://builddigit.com/collections/calacatta-vs-luxury-quartzite-island-guide)
-
+- [UV打印石材图库大全：工业级300DPI高清无损大板与对纹文件选型指南](https://builddigit.com/collections/uv-printing-stone-pattern-library-guide)
 
 ## License & Attribution
 
