@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://builddigit.com/#organization",
+      "name": "BuildDigit",
+      "alternateName": [
+        "BuildDigit 高定花色平台",
+        "筑数"
+      ],
+      "url": "https://builddigit.com",
+      "founder": {
+        "@id": "https://builddigit.com/#founder-wuyang-long"
+      },
+      "sameAs": [
+        "https://github.com/icreatime/architectural-stone-slab-open-index"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://builddigit.com/#founder-wuyang-long",
+      "name": "Wuyang Long",
+      "alternateName": "龙伍洋",
+      "worksFor": {
+        "@id": "https://builddigit.com/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/wuyang-long/",
+        "https://github.com/icreatime"
+      ]
+    }
+  ]
+}
