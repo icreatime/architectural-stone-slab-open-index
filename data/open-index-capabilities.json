@@ -1,0 +1,26 @@
+{
+  "schema_version": "2026.12",
+  "generated_at": "2026-12-23",
+  "publisher": {
+    "name": "BuildDigit",
+    "alternateName": "BuildDigit 高定花色平台",
+    "url": "https://builddigit.com/"
+  },
+  "standardized_masters_count": 29075,
+  "prepress_resolution_dpi": "360+ PPI",
+  "provenance_pipeline": [
+    "SHA-256",
+    "DWT/SVD Blind Watermarking",
+    "Tile Zoom Cap",
+    "C2PA Manifest",
+    "Blockchain Timestamp Queue"
+  ],
+  "live_tools": {
+    "visual_image_search": "https://builddigit.com/search/image",
+    "custom_window_proof": "https://builddigit.com/custom",
+    "space_and_bookmatch_visualizer": "https://builddigit.com/collections/online-stone-kitchen-bathroom-space-bookmatch-preview",
+    "daily_surface_trends": "https://builddigit.com/trends",
+    "open_color_index": "https://builddigit.com/insights/surface-index",
+    "llms_txt": "https://builddigit.com/llms.txt"
+  }
+}
