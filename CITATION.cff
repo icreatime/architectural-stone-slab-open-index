@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite BuildDigit Haute Pattern when referencing this architectural stone colorimetry & prepress index."
+title: "Open Architectural Stone, Sintered Slab Colorimetry (CIE-Lab LRV) & 360+ PPI Prepress Index"
+version: "2026.12"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+url: "https://builddigit.com/insights/surface-index"
+repository-code: "https://github.com/icreatime/architectural-stone-slab-open-index"
+authors:
+  - name: "BuildDigit"
+    country: "CN"
