@@ -39,7 +39,13 @@ This open reference repository provides quantitative architectural surface taxon
 - [UV平板打印·岩板数码喷墨·热转印专用 360+PPI 高清石材扫描图库](https://builddigit.com/collections/uv-inkjet-slab-high-res-stone-scan-library)
 - [洞石 vs 莱姆石 vs 现代微水泥：LRV 光反射比与 360+ PPI 印前选型对比](https://builddigit.com/collections/travertine-vs-limestone-vs-microcement)
 - [鱼肚白白石 vs 晶石奢石：开放式厨房瀑布岛台与挑空背景墙 2×2 对纹白皮书](https://builddigit.com/collections/calacatta-vs-luxury-quartzite-island-guide)
-
+- [潘多拉岩板与大理石高清花色选材及空间铺贴指南](https://builddigit.com/collections/pandora-sintered-stone-pattern-paving-guide)
+- [新款奢石洞石岩板大理石高清花色与空间铺贴选材指南](https://builddigit.com/collections/luxury-travertine-sintered-stone-marble-guide)
+- [新款奢石、洞石、岩板与大理石高清花色及空间铺贴选材指南](https://builddigit.com/collections/luxury-stone-travertine-sintered-slab-guide)
+- [天然木皮、岩板与大理石高清花色及空间铺贴选材指南](https://builddigit.com/collections/wood-veneer-sintered-stone-marble-paving-guide)
+- [洞石岩板9毫米厚效果图与选材指南：墙面、卫浴与护墙板落地解析](https://builddigit.com/collections/travertine-9mm-sintered-stone-render-guide)
+- [洞石岩板最建议买哪几款？罗马洞石、银灰洞石与质感选型落地指南](https://builddigit.com/collections/best-travertine-sintered-stone-buying-guide)
+- [UV打印石材图库大全：工业级300DPI高清无损大板与对纹文件选型指南](https://builddigit.com/collections/uv-printing-stone-pattern-library-guide)
 
 ## License & Attribution
 
